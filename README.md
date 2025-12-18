@@ -7,7 +7,7 @@ I sit at the intersection of **Business Strategy**, **Product Management**, and 
 ---
 
 ### 🚀 What I'm Building & Thinking About
-*   🔭 **Currently working on**: GenAI Agents for SME Lead Generation & Automating Marine Assurance workflows.
+*   🔭 **Currently working on**: GenAI Agents for SME Lead Generation & Sale Order.
 *   🌱 **Exploring**: Multi-Agent Systems (MCP), RAG architectures for Enterprise, and "0-to-1" Product Growth.
 *   💡 **Philosophy**: "Innovation succeeds through co-creation. Great products start with people."
 
@@ -21,6 +21,7 @@ I sit at the intersection of **Business Strategy**, **Product Management**, and 
 | **💸 CIMB Instant Loan** | Lead Product Owner | Launched VN's 1st instant digital loan. Disbursing **$1M daily**. |
 | **🚢 MDS Marine SaaS** | Lead Product - AI | Integrated **GenAI & RAG** to automate risk assurance for global maritime fleets. |
 | **🤖 Vibookers Chatbot** | Co-Builder | Built GenAI travel booking chatbot for seamless flight inquiries. |
+| **🤖 Mekit AI CRM SaaS Chatbot** | Co-Builder | Built GenAI SaaS platform for Lead Gểnation & Sale Order |
 
 ---
 
