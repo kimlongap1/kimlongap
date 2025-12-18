@@ -17,8 +17,8 @@ I sit at the intersection of **Business Strategy**, **Product Management**, and 
 
 | Product / Project | Role | Impact |
 | :--- | :--- | :--- |
-| **🏦 OCB Digital Bank** | Lead Product Owner | Built Super App from scratch to **2M+ users** & **+200%** transaction vol. |
-| **💸 CIMB Instant Loan** | Lead Product Owner | Launched VN's 1st instant digital loan. Disbursing **$1M daily**. |
+| **🏦 OCB Digital Bank** | Lead Product Delivery | Built Super App from scratch to **2M+ users** & **+200%** transaction vol. |
+| **💸 CIMB Bank B2B Personal Instant Loan ** | Lead Product Delivery | Launched VN's 1st instant digital loan. Disbursing **$1M daily**. |
 | **🚢 MDS Marine SaaS** | Lead Product - AI | Integrated **GenAI & RAG** to automate risk assurance for global maritime fleets. |
 | **🤖 Vibookers Chatbot** | Co-Builder | Built GenAI travel booking chatbot for seamless flight inquiries. |
 | **🤖 Mekit AI CRM SaaS Chatbot** | Co-Builder | Built GenAI SaaS platform for Lead Gểnation & Sale Order |
